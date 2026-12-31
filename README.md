@@ -73,16 +73,8 @@ Abri o painel, mudei **Audio streaming mode** de **Default** para **Mode 1** e r
 
 Desde a mudança, percebi menos interrupções. Ainda não contei os cortes nem medi o tempo de cada sessão. Também não ouvi música por tempo suficiente com o cabo direto para saber se o problema é exclusivo do adaptador.
 
-### Como comparar os resultados
+Continuo testando a smartBox no **Mode 1** no dia a dia. Estou de olho nos cortes de áudio e em possíveis travamentos da tela do CarPlay. Se eu notar alguma mudança, volto aqui para contar o que aconteceu.
 
-Para testar o efeito do ajuste, a comparação que falta é entre Default e Mode 1 no mesmo adaptador. O cabo direto ajuda a responder outra pergunta, se o áudio também corta sem a smartBox. Para quem quiser repetir o teste, deixo a ficha em branco. A ideia é usar o mesmo iPhone, a mesma porta USB e a mesma sequência de músicas baixadas pelo mesmo tempo.
-
-| Conexão | Minutos ouvidos | Quantos cortes, inclusive zero | Aviso de navegação, pausa ou desconexão? |
-| --- | --- | --- | --- |
-| Cabo direto | | | |
-| smartBox em Default | | | |
-| smartBox em Mode 1 | | | |
-
-**English · Wireless CarPlay audio dropouts** — I noticed fewer dropouts after switching the smartBox Audio streaming mode from Default to Mode 1. Firmware and Wi-Fi channel stayed the same. I verified that the setting persisted, but I haven't measured dropout rates or ruled out interruptions over direct USB.
+**English · Wireless CarPlay audio dropouts** — I noticed fewer dropouts after switching the smartBox Audio streaming mode from Default to Mode 1. Firmware and Wi-Fi channel stayed the same. I verified that the setting persisted, but I haven't measured dropout rates or ruled out interruptions over direct USB. I'm still testing Mode 1 in daily use, watching for audio dropouts and screen freezes. I'll update this post if I notice any changes.
 
 Se você passou por algo parecido, qual era a versão do SYNC e o que aconteceu quando repetiu o teste? Para comparar, bastam os dados do teste. Evite publicar o XML bruto, o chassi, números de série ou fotos que identifiquem o veículo.
