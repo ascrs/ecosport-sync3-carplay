@@ -1,6 +1,6 @@
 # Ford EcoSport 2019/2020 no Brasil • SYNC 3 e Apple CarPlay
 
-Quando o CarPlay não abria na minha EcoSport, testei vários cabos. Guardei os cabos e o XML da central. Os dois acabaram ajudando em etapas diferentes do diagnóstico.
+Quando o CarPlay não abria na minha EcoSport, testei três cabos. Guardei os três para repetir o teste depois da atualização. Também guardei o XML da central, que me ajudou a conferir os dados do módulo.
 
 São três relatos de um único carro, com um resumo em inglês no fim de cada um. Os testes no carro foram da versão 3.0.17276 para a 3.4.21265. A 3.4.23188 ficou só na análise de arquivos no PC.
 
@@ -11,7 +11,17 @@ São três relatos de um único carro, com um resumo em inglês no fim de cada u
 <a id="carplay-usb"></a>
 ## 1. CarPlay por USB antes e depois da atualização do SYNC 3
 
-Na **3.0.17276**, nenhum dos cabos que testei abriu o CarPlay. Depois da atualização por pendrive para a **3.4.21265**, repeti o teste com cada um deles, ligando o iPhone direto à USB. **O CarPlay abriu com todos.** Com um adaptador na USB, consegui usar o CarPlay sem fio.
+Liguei o iPhone direto à porta USB da EcoSport. Na **3.0.17276**, o CarPlay não abriu com nenhum dos três cabos. Depois da atualização por pendrive para a **3.4.21265**, repeti o teste com os mesmos cabos. **O CarPlay abriu com os três.**
+
+| Cabo que testei | SYNC 3.0.17276 | SYNC 3.4.21265 |
+| --- | --- | --- |
+| [Baseus USB para Lightning](https://www.mercadolivre.com.br/cabo-usb-p-lightning-baseus-iphone-24a-rapido-1m-cor-preto/p/MLB25413271?pdp_filters=item_id:MLB3936436287), preto, 1 m, 2,4 A | Não abriu | Abriu |
+| [i2GO Lightning](https://www.mercadolivre.com.br/cabo-lightning-i2go-certificado-mfi-2m-24a-preto/p/MLB28202552?pdp_filters=item_id:MLB4085054761), preto, 2 m, 2,4 A, anunciado como certificado MFi | Não abriu | Abriu |
+| Lightning para USB-A, branco, comprado na iPlace | Não abriu | Abriu |
+
+Na loja da iPlace só tinha o branco. Paguei **R$ 129 em dezembro de 2026**. Foi o mais caro dos três. Achei os cabos originais da Apple caros demais, então não comprei nem testei nenhum.
+
+O que conferi aqui foi se o CarPlay abria com cada cabo. Ainda não comparei a estabilidade do áudio em sessões longas. Também consegui usar o CarPlay sem fio com um adaptador na USB.
 
 Usei o [Syn3 Updater da CyanLabs](https://github.com/cyanlabs/Syn3Updater) 3.0.3 para preparar o pendrive. Para conferir o que de fato ficou instalado, comparei o XML de antes com duas leituras posteriores e com a tela de diagnóstico do carro.
 
@@ -22,7 +32,7 @@ Usei o [Syn3 Updater da CyanLabs](https://github.com/cyanlabs/Syn3Updater) 3.0.3
 
 Se eu tivesse descartado os cabos na primeira tentativa, teria perdido essa comparação. Eles conseguiram transmitir dados com a nova instalação. Como a reformatação também trocou voz, mapas, voz da navegação e Gracenote, não consegui isolar o que fez o CarPlay abrir. A compatibilidade da atualização e do método de instalação precisa ser conferida para cada central.
 
-**English · Wired CarPlay** — None of my cables launched CarPlay on SYNC 3.0.17276. Every one of them worked when I repeated the direct USB test on 3.4.21265. Several packages changed during the update, so I couldn't isolate the cause.
+**English · Wired CarPlay** — I tested a 1 m Baseus cable, a 2 m i2GO cable advertised as MFi certified and a white Lightning to USB-A cable bought at an iPlace store in Brazil. None launched CarPlay on SYNC 3.0.17276. All three did on 3.4.21265 over direct USB. I didn't test any Apple-branded cables or compare long-term audio stability. Several packages changed during the update, so I couldn't isolate the cause.
 
 <a id="interrogator"></a>
 ## 2. PKG_ERR04 no Interrogator e XML incompleto na 3.4.21265
